@@ -1,5 +1,8 @@
 # Changelog
 
+## 🔹 Version 1.20.1 - (29.11.2026)
+- Updated newt to 1.20.1
+
 ## 🔹 Version 1.20.0 - (04.11.2026)
 - Updated newt to 1.20.0
 
