@@ -1,5 +1,5 @@
 # Use the official Home Assistant add-on base image
-FROM ghcr.io/hassio-addons/base:21.1.0
+FROM ghcr.io/hassio-addons/base:21.1.1
 
 # Define the Newt version (used everywhere below)
 ARG NEWT_VERSION=1.20.1
