@@ -2,7 +2,7 @@
 FROM ghcr.io/hassio-addons/base:22.0.0
 
 # Define the Newt version (used everywhere below)
-ARG NEWT_VERSION=1.22.2
+ARG NEWT_VERSION=1.23.0
 ENV NEWT_VERSION=${NEWT_VERSION}
 
 # Install dependencies
